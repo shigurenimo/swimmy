@@ -10,7 +10,7 @@
     { "pattern": "www.swimmy.io", "custom_domain": true },
   ],
   "vars": {
-    "READ_ONLY": "false",
+    "READ_ONLY": "true",
   },
   "assets": {
     "directory": "dist/client",
