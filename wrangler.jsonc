@@ -10,7 +10,7 @@
     { "pattern": "www.swimmy.io", "custom_domain": true },
   ],
   "vars": {
-    "READ_ONLY": "true",
+    "READ_ONLY": "false",
   },
   "assets": {
     "directory": "dist/client",
@@ -21,7 +21,7 @@
     {
       "binding": "DB",
       "database_name": "swimmy",
-      "database_id": "5da58112-3d9b-4780-b26d-2a6fb4f088cc",
+      "database_id": "c4e2e44d-6c2e-493c-8b8b-464a7ad3cd4b",
       "migrations_dir": "db/migrations",
     },
   ],
